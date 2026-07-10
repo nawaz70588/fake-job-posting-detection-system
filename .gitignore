@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Project Datasets
+data/
+
+# Intermediate features & numpy saves
+models/X_train.npy
+models/X_test.npy
+models/y_train.npy
+models/y_test.npy
+models/X_train.pkl
+models/X_test.pkl
+models/y_train.pkl
+models/y_test.pkl
+
+# Exclude large non-essential models
+models/Random_Forest_*.pkl
+models/Naive_Bayes_*.pkl
+models/SVM_*.pkl
+models/Decision_Tree_*.pkl
+models/Gradient_Boosting_*.pkl
+models/XGBoost_*.pkl
+models/Logistic_Regression_*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db

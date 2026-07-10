@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+joblib
+streamlit
+wordcloud
+shap
+xgboost
+reportlab
+ipykernel
